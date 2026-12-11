@@ -27,6 +27,13 @@ anywhere.
     "url": "https://mcp.context7.com/mcp",
     "transport": "http",
     "enabled": true
+  },
+  "floo": {
+    "url": "https://api.getfloo.com/mcp",
+    "transport": "http",
+    "headers": {
+      "Authorization": "Bearer ${FLOO_KEY}"
+    }
   }
 }
 ```
