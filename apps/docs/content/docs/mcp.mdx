@@ -35,6 +35,28 @@ lives under **Settings**). Two kinds of servers:
 Once connected, every tool the server offers shows up in your agents'
 toolboxes automatically.
 
+### Example: Floo
+
+[Floo](https://getfloo.com/docs/guides/mcp) lets agents build and run
+production web apps, with hosting, Postgres, auth, scheduled jobs, and
+storage managed through MCP. Connect it as a URL server, passing your
+Floo API key in the `Authorization` header:
+
+```json
+{
+  "mcpServers": {
+    "floo": {
+      "url": "https://api.getfloo.com/mcp",
+      "transport": "http",
+      "headers": { "Authorization": "Bearer ${FLOO_KEY}" }
+    }
+  }
+}
+```
+
+Your agents can then deploy apps and use Floo's Postgres, cron, and
+storage tools from their toolboxes.
+
 ## Workforce-wide vs. private
 
 Servers in `mcp.json` are available to the whole workforce. An agent can
